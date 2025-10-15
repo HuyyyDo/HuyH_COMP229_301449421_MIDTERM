@@ -1,0 +1,22 @@
+{
+  "name": "comp229-f2025-midterm",
+  "version": "1.0.0",
+  "description": "COMP229 F2025 Midterm - Used Car Store API",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "http-errors": "^2.0.0",
+    "method-override": "^3.0.0",
+    "mongoose": "^8.5.3",
+    "morgan": "^1.10.0",
+    "body-parser": "^1.20.3"
+  }
+}
